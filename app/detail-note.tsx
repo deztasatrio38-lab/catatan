@@ -10,8 +10,8 @@ const DetailNote = () => {
   const [content, setContent] = useState(params.content)
   const {error, mutate: editNote } = useEditNote()
   return (
-    <View style={{marginLeft:"10"}}>
-      <View style={{flexDirection: "row", padding: 10, justifyContent:"space-between", width:"100%", marginTop: "30"}}>
+    <View style={{marginLeft:10}}>
+      <View style={{flexDirection: "row", padding: 10, justifyContent:"space-between", width:"100%", marginTop: 30}}>
       <TouchableOpacity onPress={()=> router.replace("/")}>
         <Ionicons name="arrow-back" size={20}/>
       </TouchableOpacity>
